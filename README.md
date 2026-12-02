@@ -50,8 +50,7 @@ Images are resized to 64 × 64 pixels, converted to grayscale, and normalized be
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-```
+git clone https://github.com/hagerfathy742-a11y/Brain-Tumor-Detection.git```
 
 Install the required libraries:
 
