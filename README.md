@@ -7,7 +7,14 @@ This project uses Deep Learning and Convolutional Neural Networks (CNN) to class
 * **No Tumor**
 * **Tumor**
 
-The goal is to build an image classification model using Python and TensorFlow/Keras.
+The project is implemented using Python and TensorFlow/Keras.
+
+## 🎯 Project Objectives
+
+* Build a CNN model for brain MRI image classification.
+* Preprocess MRI images before training.
+* Train and evaluate the model.
+* Measure the model's classification performance.
 
 ## 🛠️ Technologies Used
 
@@ -22,28 +29,39 @@ The goal is to build an image classification model using Python and TensorFlow/K
 
 ## ⚙️ Model Architecture
 
-The CNN model consists of:
+The CNN model consists of the following layers:
 
-* Conv2D
-* MaxPooling2D
-* Flatten
-* Dense Layer
-* Sigmoid Output Layer
+1. Conv2D
+2. MaxPooling2D
+3. Conv2D
+4. MaxPooling2D
+5. Flatten
+6. Dense
+7. Sigmoid Output Layer
+
+## 🖼️ Image Preprocessing
+
+The MRI images are processed before training:
+
+* Resizing images to 64 × 64 pixels.
+* Converting images to grayscale.
+* Normalizing pixel values.
+* Preparing images and labels for model training.
 
 ## 📊 Dataset
 
-The dataset contains brain MRI images divided into three subsets:
+The dataset is divided into three subsets:
 
 * Training Set: 70%
 * Validation Set: 15%
 * Testing Set: 15%
 
-Images are resized to 64 × 64 pixels, converted to grayscale, and normalized before training.
-
 ## 📈 Model Results
 
+The model achieved the following results:
+
 * **Test Accuracy:** 94.74%
-* **Correct Predictions:** 36 out of 38 test images
+* **Correct Predictions:** 36 out of 38 test images.
 
 ## 🚀 Installation
 
@@ -59,16 +77,24 @@ Install the required libraries:
 pip install -r requirements.txt
 ```
 
+## ▶️ How to Run
 
-
-<WritingBlock id="58214" variant="standard">#### ▶️ How to Run
+Run the Python file:
 
 ```bash
 python main.py
 ```
 
+## 📁 Project Structure
+
+```text
+Brain-Tumor-Detection/
+│
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
 ## ⚠️ Disclaimer
 
-This project is for educational purposes only and is not intended for medical diagnosis.
-
-
+This project is for educational purposes only and is not intended for medical diagnosis. It should not be used as a substitute for professional medical advice.
