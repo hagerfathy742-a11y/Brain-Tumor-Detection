@@ -61,11 +61,14 @@ pip install -r requirements.txt
 
 
 
-<WritingBlock id="58214" variant="standard">## ▶️ How to Run
+<WritingBlock id="58214" variant="standard">#### ▶️ How to Run
 
 ```bash
 python main.py
+```
 
 ## ⚠️ Disclaimer
 
 This project is for educational purposes only and is not intended for medical diagnosis.
+
+
