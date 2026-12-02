@@ -59,13 +59,12 @@ Install the required libraries:
 pip install -r requirements.txt
 ```
 
-```
 
-## ▶️ How to Run
+
+<WritingBlock id="58214" variant="standard">## ▶️ How to Run
 
 ```bash
 python main.py
-```
 
 ## ⚠️ Disclaimer
 
